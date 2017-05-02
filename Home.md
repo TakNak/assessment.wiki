@@ -4,3 +4,6 @@
 
 ### 制約事項
 Chrome と Sleipnir でしか動作しません
+
+# 診断結果一覧
+[こちら](Results)
